@@ -1,0 +1,8 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.8
+pymatching>=2.2
+stim>=1.12
+
+# Optional: required only for live job submission/telemetry on Origin Quantum Cloud
+# pyqpanda3
